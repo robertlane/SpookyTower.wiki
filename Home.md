@@ -18,4 +18,5 @@
 
 ## Changes not originally planed
 ~~Update music system to use native pygame methods~~
+
 Change keyboard controls for additional input options
