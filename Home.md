@@ -1,7 +1,7 @@
 # Welcome to the Spooky Tower wiki!
 
 ## Road Map
-Change game theme from bricks and turtle to specter/ghost and night sky
+~~Change game theme from bricks and turtle to specter/ghost and night sky~~
 
 ~~Change character speed~~ _not needed_
 
@@ -18,4 +18,4 @@ Change game theme from bricks and turtle to specter/ghost and night sky
 
 ## Changes not originally planed
 ~~Update music system to use native pygame methods~~
-Change keyboard controls
+Change keyboard controls for additional input options
